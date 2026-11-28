@@ -1,12 +1,8 @@
 <p align="center"
-<img src="https://i.pinimg.com/736x/af/a5/a2/afa5a21a4a44cd8b337a418662821257.jpg" alt="This may contain: two white teddy bears with pink bows on their ears and noses are sitting side by side"/><img width="736" height="278" alt="image" src="https://github.com/user-attachments/assets/1eb13d9a-fb7b-4a69-9217-547a37f2c3e4" />
+https://pin.it/34mn79AT7
 <p align="center"
   
  
-<p align="center"
-<img src="https://i.pinimg.com/736x/65/72/78/657278f28b20328e3fa722cf4d4839b4.jpg" alt="Story pin image"/><img width="736" height="795" alt="image" src="https://github.com/user-attachments/assets/b5727193-ed27-4840-8517-86eed9ddf135" />
-
-<p align="center"
 
 ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 .
 <p align="center"
